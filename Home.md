@@ -10,5 +10,9 @@ It's my first time using the Socket module so there may be some issues - if you 
 (v0.1.1) 
 * Changed so that the Server must be located on the same device.
 
+(v0.2.0)
+* Applied two Patches.
+* Added Cross-Client connection (however it is not working as I expected).
+
 ## Goal
 The plan is to get this to a stage where Multiple Clients can send and recieve messages from eachother via a Server.
